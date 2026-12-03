@@ -1,0 +1,14 @@
+{
+  "name": "easy-local-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "One-click download of local Ollama models",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js"
+  }
+}
