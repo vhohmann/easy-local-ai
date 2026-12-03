@@ -15,6 +15,8 @@ The page can switch between Portuguese and English.
 
 ## If you are adding this to your own project
 
+In Cursor, the agent skill in `.cursor/skills/easy-local-ai/` describes how to embed this downloader (sidecar, vendor, or UI bridge). Read `SKILL.md` there first.
+
 Edit `models.json`. That file is the only list of models. The names are Ollama model names. The defaults are `qwen2.5:7b` (answers) and `bge-m3` (meaning).
 
 ```json

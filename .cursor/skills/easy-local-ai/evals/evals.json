@@ -1,0 +1,23 @@
+{
+  "skill_name": "easy-local-ai",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building an Express app on port 3000. Add easy-local-ai as a subfolder so users can one-click pull Ollama models llama3.2:3b and nomic-embed-text. Tell me what to run and how my Express server should check if models are ready.",
+      "expected_output": "Sidecar layout, models.json with those two names, health polling from Express backend to 127.0.0.1:8787, no client-side cross-origin POST",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "New Vite frontend + small Node API. I want a Memory Boy-style setup button with progress bars for missing Ollama models. Should I copy easy-local-ai or call it? What endpoints do I hit?",
+      "expected_output": "Recommends sidecar or vendor with rationale; documents GET /api/health, POST /api/setup {}, GET /api/setup poll loop; does not invent client model POST body",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "My users are on Windows and won't use a terminal. What do I ship so they double-click and get the download page?",
+      "expected_output": "start.bat, Node install redirect, EASY_LOCAL_AI_OPEN, keep server window open, static Baixar agora button; models.json only config",
+      "files": []
+    }
+  ]
+}
